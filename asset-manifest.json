@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/image-upload-react/static/css/main.984a27d3.css",
+    "main.js": "/image-upload-react/static/js/main.881cea97.js",
+    "index.html": "/image-upload-react/index.html",
+    "main.984a27d3.css.map": "/image-upload-react/static/css/main.984a27d3.css.map",
+    "main.881cea97.js.map": "/image-upload-react/static/js/main.881cea97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.984a27d3.css",
+    "static/js/main.881cea97.js"
+  ]
+}
