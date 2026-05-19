@@ -1,0 +1,176 @@
+ /* 🌌 Global App Theme */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #0b0f1a;
+  color: white;
+}
+
+/* Main App wrapper */
+.App {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Remove default CRA styles completely */
+.App-logo,
+.App-header,
+.App-link {
+  display: none;
+}
+
+/* Optional smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+
+.saved-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+
+  background: radial-gradient(circle at top, #1a1f3c, #0b0f1a);
+  color: white;
+}
+
+.saved-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+
+  background: linear-gradient(90deg, #ffd700, #ff4ecd, #00d2ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.saved-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.saved-card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.saved-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.saved-card img:hover {
+  transform: scale(1.08);
+}
+
+.saved-info {
+  padding: 12px;
+}
+
+.saved-info h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.saved-badge {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #ffd700;
+}
+
+.remove-btn {
+  margin-top: 10px;
+  width: 100%;
+
+  padding: 8px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  background: rgba(255, 0, 80, 0.2);
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: rgba(255, 0, 80, 0.4);
+  transform: scale(1.05);
+}
+
+.saved-empty {
+  text-align: center;
+  margin-top: 50px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.saved-empty button {
+  margin-top: 10px;
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(90deg, #6c5ce7, #00d2ff);
+  color: white;
+  cursor: pointer;
+}
+.saved-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.remove-btn {
+  margin-top: 12px;
+  width: 100%;
+
+  padding: 10px 12px;
+
+  border: none;
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  color: white;
+
+  background: linear-gradient(135deg, #ff4d6d, #ff006e);
+
+  box-shadow: 0 8px 20px rgba(255, 0, 110, 0.25);
+
+  transition: all 0.3s ease;
+}
+
+/* ✨ hover effect */
+.remove-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 0 20px rgba(255, 0, 110, 0.4);
+}
+
+/* click effect */
+.remove-btn:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,111 @@
+ .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 20px;
+
+  background: rgba(10, 12, 25, 0.6);
+  backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* 🌟 Logo */
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+
+  background: linear-gradient(90deg, #6c5ce7, #00d2ff, #ff4ecd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 15px rgba(108, 92, 231, 0.4);
+}
+
+/* 🔍 Search bar */
+.search {
+  width: 300px;
+  padding: 10px 14px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+
+  color: white;
+  outline: none;
+
+  transition: 0.3s ease;
+}
+
+.search:focus {
+  border-color: #00d2ff;
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.3);
+  transform: scale(1.03);
+}
+
+/* 🎮 Buttons container */
+.nav-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* 🔘 Buttons */
+.nav-actions button {
+  padding: 8px 14px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+
+  color: white;
+  font-size: 13px;
+
+  transition: all 0.25s ease;
+}
+
+/* ✨ Hover effect */
+.nav-actions button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #6c5ce7, #00d2ff);
+  box-shadow: 0 0 15px rgba(108, 92, 231, 0.4);
+}
+
+/* ⭐ Special saved button */
+.nav-actions button:nth-child(3) {
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .search {
+    width: 140px;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .nav-actions button {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,97 @@
+ /* MAIN HOME */
+.home-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+
+  background:
+    radial-gradient(circle at top left, rgba(98, 0, 255, 0.25), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(0, 183, 255, 0.2), transparent 30%),
+    #0b1020;
+
+  color: white;
+}
+
+/* HERO SECTION */
+.home-title {
+  text-align: center;
+
+  font-size: 3rem;
+  font-weight: 700;
+
+  margin-bottom: 20px;
+
+  background: linear-gradient(
+    90deg,
+    #7f5cff,
+    #00d2ff,
+    #ff4ecd
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  letter-spacing: 1px;
+}
+
+/* DESCRIPTION */
+.home-container p {
+  max-width: 900px;
+
+  margin: auto;
+  margin-bottom: 25px;
+
+  text-align: center;
+
+  font-size: 16px;
+  line-height: 1.9;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  padding: 0 10px;
+}
+
+/* QUOTE */
+.home-container pre {
+  text-align: center;
+
+  font-size: 18px;
+  font-weight: 500;
+
+  color: #c7bfff;
+
+  margin-bottom: 50px;
+
+  white-space: pre-wrap;
+
+  font-family: "Poppins", sans-serif;
+}
+
+/* OPTIONAL ITALIC GLOW */
+.home-container pre i {
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #b388ff,
+    #00d2ff
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .home-container p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .home-container pre {
+    font-size: 15px;
+  }
+}
